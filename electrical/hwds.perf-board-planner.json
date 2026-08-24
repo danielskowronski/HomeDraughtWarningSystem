@@ -1,0 +1,189 @@
+{
+  board: {
+    rows: 20,
+    rowLabels: ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20"],
+    cols: 14,
+    colLabels: ["A","B","C","D","E","F","G","H","I","J","K","L","M","N"],
+    pitch: 254
+  },
+  componentLibrary: {
+    point: {
+      rows: 1,
+      cols: 1,
+      pins: {
+        x: { r: 0, c: 0, name: "X", color: "#000000", labelPos: "top" }
+      },
+      shape: { type: "box", label: "P" }
+    },
+    simple_led_vert: {
+      rows: 3,
+      cols: 1,
+      pins: {
+        a: { r: 0, c: 0, name: "anode", color: "#ff0000", labelPos: "left" },
+        c: { r: 2, c: 0, name: "cathode", color: "#000000", labelPos: "left" }
+      },
+      shape: { type: "box", label: "LED" }
+    },
+    resistor_horz: {
+      rows: 1,
+      cols: 4,
+      pins: {
+        "1": { r: 0, c: 0, name: "1", color: "#000000", labelPos: "top" },
+        "2": { r: 0, c: 3, name: "2", color: "#000000", labelPos: "top" }
+      },
+      shape: { type: "box", label: "R" }
+    },
+    esp32_devboard: {
+      rows: 19,
+      cols: 10,
+      pins: {
+        "3V3": { r: 0, c: 0, name: "3V3", color: "#ff0000", labelPos: "left" },
+        "RST": { r: 1, c: 0, name: "RST", color: "#aaaaaa", labelPos: "left" },
+        "GPIO36": { r: 2, c: 0, name: "I/36", color: "#00aa00", labelPos: "left" },
+        "GPIO39": { r: 3, c: 0, name: "I/39", color: "#00aa00", labelPos: "left" },
+        "GPIO34": { r: 4, c: 0, name: "I/34", color: "#00aa00", labelPos: "left" },
+        "GPIO35": { r: 5, c: 0, name: "I/35", color: "#00aa00", labelPos: "left" },
+        "GPIO32": { r: 6, c: 0, name: "IO/32", color: "#550055", labelPos: "left" },
+        "GPIO33": { r: 7, c: 0, name: "IO/33", color: "#550055", labelPos: "left" },
+        "GPIO25": { r: 8, c: 0, name: "iO/25", color: "#005555", labelPos: "left" },
+        "GPIO26": { r: 9, c: 0, name: "iO/26", color: "#005555", labelPos: "left" },
+        "GPIO27": { r: 10, c: 0, name: "iQ/27", color: "#005555", labelPos: "left" },
+        "GPIO14": { r: 11, c: 0, name: "iQ/14", color: "#005555", labelPos: "left" },
+        "GPIO12": { r: 12, c: 0, name: "-/12", color: "#444444", labelPos: "left" },
+        "GND1": { r: 13, c: 0, name: "GND", color: "#000000", labelPos: "left" },
+        "GPIO13": { r: 14, c: 0, name: "iQ/13", color: "#005555", labelPos: "left" },
+        "SD2": { r: 15, c: 0, name: "X", color: "#aaaaaa", labelPos: "left" },
+        "SD3": { r: 16, c: 0, name: "X", color: "#aaaaaa", labelPos: "left" },
+        "CND": { r: 17, c: 0, name: "X", color: "#aaaaaa", labelPos: "left" },
+        "5V": { r: 18, c: 0, name: "5V", color: "#ff00ff", labelPos: "left" },
+
+        "GND2": { r: 0, c: 9, name: "GND", color: "#000000", labelPos: "right" },
+        "GPIO23": { r: 1, c: 9, name: "23/iQ", color: "#0055aa", labelPos: "right" },
+        "GPIO22": { r: 2, c: 9, name: "22/SCL", color: "#00dd00", labelPos: "right" },
+        "GPIO01": { r: 3, c: 9, name: "01/iQ", color: "#005555", labelPos: "right" },
+        "GPIO03": { r: 4, c: 9, name: "03/iQ", color: "#005555", labelPos: "right" },
+        "GPIO21": { r: 5, c: 9, name: "21/SDA", color: "#dddd00", labelPos: "right" },
+        "GND3": { r: 6, c: 9, name: "GND", color: "#000000", labelPos: "right" },
+        "GPIO19": { r: 7, c: 9, name: "19/iQ", color: "#005555", labelPos: "right" },
+        "GPIO18": { r: 8, c: 9, name: "18/iQ", color: "#005555", labelPos: "right" },
+        "GPIO05": { r: 9, c: 9, name: "05/-", color: "#444444", labelPos: "right" },
+        "GPIO17": { r: 10, c: 9, name: "17/iQ", color: "#005555", labelPos: "right" },
+        "GPIO16": { r: 11, c: 9, name: "16/iQ", color: "#005555", labelPos: "right" },
+        "GPIO04": { r: 12, c: 9, name: "04/-", color: "#444444", labelPos: "right" },
+        "GPIO00": { r: 13, c: 9, name: "00/-", color: "#444444", labelPos: "right" },
+        "GPIO02": { r: 14, c: 9, name: "02/-", color: "#444444", labelPos: "right" },
+        "GPIO15": { r: 15, c: 9, name: "15/-", color: "#444444", labelPos: "right" },
+        "SD1": { r: 16, c: 9, name: "X", color: "#aaaaaa", labelPos: "right" },
+        "SDD": { r: 17, c: 9, name: "X", color: "#aaaaaa", labelPos: "right" },
+        "CLK": { r: 18, c: 9, name: "X", color: "#aaaaaa", labelPos: "right" },
+      },
+      shape: { type: "box", label: "ESP32 Dev Board" }
+    },
+
+    i2c_conn: {
+      rows: 4,
+      cols: 1,
+      pins: {
+        "SCL": { r: 3, c: 0, name: "SCL", color: "#00ff00", labelPos: "bottom" },
+        "SDA": { r: 2, c: 0, name: "SDA", color: "#ffff00", labelPos: "bottom" },
+        "GND": { r: 1, c: 0, name: "GND", color: "#000000", labelPos: "top" },
+        "VCC": { r: 0, c: 0, name: "VCC", color: "#ff0000", labelPos: "top" }
+      },
+      shape: { type: "box", label: "" }
+    },
+
+    max3485: {
+      rows: 4,
+      cols: 4,
+      pins: {
+        "8": { r: 0, c: 0, name: "Vcc", color: "#cc0000", labelPos: "bottom" },
+        "7": { r: 0, c: 1, name: "B", color: "#00cc00", labelPos: "bottom" },
+        "6": { r: 0, c: 2, name: "A", color: "#cccc00", labelPos: "bottom" },
+        "5": { r: 0, c: 3, name: "GND", color: "#333333", labelPos: "bottom" },
+
+        "4": { r: 3, c: 3, name: "DI", color: "#0000cc", labelPos: "top" },
+        "3": { r: 3, c: 2, name: "DE", color: "#00cccc", labelPos: "top" },
+        "2": { r: 3, c: 1, name: "!RE", color: "#00cccc", labelPos: "top" },
+        "1": { r: 3, c: 0, name: "RO", color: "#ff8c00", labelPos: "top" },
+      },
+      shape: { type: "box", label: "MAX3485" }
+    },
+
+    wind_conn: {
+      rows: 1,
+      cols: 4,
+      pins: {
+        "1": { r: 0, c: 0, name: "5V", color: "#ff0000", labelPos: "top" },
+        "2": { r: 0, c: 1, name: "B", color: "#00cc00", labelPos: "top" },
+        "3": { r: 0, c: 2, name: "A", color: "#cccc00", labelPos: "top" },
+        "4": { r: 0, c: 3, name: "GND", color: "#333333", labelPos: "top" },
+      },
+      shape: { type: "box", label: "" }
+    },
+
+    pptc: {
+      rows: 3,
+      cols: 1,
+      pins: {
+        "1": { r: 0, c: 0, name: "", color: "#000000", labelPos: "top" },
+        "2": { r: 2, c: 0, name: "", color: "#000000", labelPos: "top" },
+      },
+      shape: { type: "box", label: "PPTC" }
+    },
+    buzzer: {
+      rows: 4,
+      cols: 1,
+      pins: {
+        "+": { r: 0, c: 0, name: "+", color: "#ff0000", labelPos: "top" },
+        "-": { r: 3, c: 0, name: "-", color: "#000000", labelPos: "bottom" },
+      },
+      shape: { type: "box", label: "BUZZ" }
+    }
+
+  },
+  placements: [
+    { id: "U1", component: "esp32_devboard", side: "front", r: 1, c: 2 },
+    { id: "disp", component: "i2c_conn", side: "front", r: 1, c: 0 },
+    { id: "U2", component: "max3485", side: "front", r: 3, c: 5 },
+    { id: "wind", component: "wind_conn", side: "front", r: 1, c: 5 },
+
+    { id: "", component: "buzzer", side: "front", r: 11, c: 6 },
+    { id: "", component: "pptc", side: "front", r: 16, c: 4 },
+  ],
+  wires: [
+
+
+    { side: "back", from: { r: 4, c: 8 }, to: { r: 4, c: 0 }, color: "#00ff00" },
+    { side: "back", from: { r: 3, c: 11 }, to: { r: 4, c: 8 }, color: "#00ff00" },
+    { side: "back", from: { r: 6, c: 11 }, to: { r: 3, c: 0 }, color: "#ffff00" },
+    { side: "back", from: { r: 2, c: 8 }, to: { r: 2, c: 0 }, color: "#000000" },
+    { side: "back", from: { r: 1, c: 2 }, to: { r: 1, c: 0 }, color: "#ff0000" },
+
+    { side: "back", from: { r: 1, c: 2 }, to: { r: 3, c: 5 }, color: "#ff0000" },
+    { side: "back", from: { r: 2, c: 8 }, to: { r: 3, c: 8 }, color: "#000000" },
+    { side: "back", from: { r: 2, c: 8 }, to: { r: 1, c: 8 }, color: "#000000" },
+
+
+    { side: "back", from: { r: 1, c: 11 }, to: { r: 1, c: 8 }, color: "#000000" },
+    { side: "back", from: { r: 3, c: 7 }, to: { r: 1, c: 7 }, color: "#fffacd" },
+    { side: "back", from: { r: 3, c: 6 }, to: { r: 1, c: 6 }, color: "#76ff7a" },
+
+
+    { side: "back", from: { r: 6, c: 8 }, to: { r: 11, c: 11 }, color: "#0000ff" },
+    { side: "back", from: { r: 6, c: 5 }, to: { r: 9, c: 5 }, color: "#ffa500" },
+    { side: "back", from: { r: 9, c: 5 }, to: { r: 12, c: 11 }, color: "#ffa500" },
+
+    { side: "back", from: { r: 14, c: 2 }, to: { r: 14, c: 6 }, color: "#000000" },
+    { side: "back", from: { r: 11, c: 2 }, to: { r: 11, c: 6 }, color: "#00ffff" },
+
+    // direction selection
+    { side: "back", from: { r: 6, c: 6 }, to: { r: 6, c: 7 }, color: "#00ffff" },
+    { side: "back", from: { r: 6, c: 7 }, to: { r: 9, c: 7 }, color: "#00ffff" },
+    { side: "back", from: { r: 9, c: 7 }, to: { r: 9, c: 11 }, color: "#00ffff" },
+
+    // 5V
+    { side: "back", from: { r: 1, c: 5 }, to: { r: 1, c: 4 }, color: "#ff00ff" },
+    { side: "back", from: { r: 1, c: 4 }, to: { r: 16, c: 4 }, color: "#ff00ff" },
+    { side: "back", from: { r: 18, c: 4 }, to: { r: 19, c: 2 }, color: "#ff00ff" },
+  ]
+}
